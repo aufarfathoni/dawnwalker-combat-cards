@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>The Blood of Dawnwalker Patch 1.2 Combat, Healing & Modding Quick Sheet</title>
+  <meta name="description" content="Compact PC 1.2.0 quick-reference sheet for directional block controls, day human health vs. night blood healing, 11 Murohn lairs, and safe Steam mod loaders by Dawnwalker Wiki." />
+  <style>
+    :root { color-scheme: dark; --bg: #0f1117; --card: #181c26; --border: #2a3040; --text: #e6e9ef; --muted: #9aa4b8; --accent: #e05252; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+    header { border-bottom: 1px solid var(--border); padding-bottom: 20px; margin-bottom: 28px; }
+    h1 { font-size: 1.9rem; margin: 0 0 10px; line-height: 1.25; }
+    h2 { font-size: 1.3rem; margin: 28px 0 12px; color: #f4b4b4; }
+    p { margin: 0 0 14px; color: var(--text); }
+    .meta { color: var(--muted); font-size: 0.92rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin: 18px 0; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 18px; }
+    table { width: 100%; border-collapse: collapse; margin: 16px 0; background: var(--card); border: 1px solid var(--border); }
+    th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border); font-size: 0.95rem; }
+    th { color: #f4b4b4; background: #141822; }
+    a { color: #ff8585; text-decoration: underline; text-underline-offset: 2px; }
+    code { background: #12151f; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+    footer { margin-top: 36px; padding-top: 18px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>The Blood of Dawnwalker Patch 1.2 Combat, Healing &amp; Modding Quick Sheet</h1>
+      <p class="meta">Maintained by <a href="https://dawnwalker.org">Dawnwalker Wiki</a> · Verified on PC 1.2.0 · Open MIT Quick-Reference Companion</p>
+      <p>Keep this lightweight single-page reference open beside your game while learning zero-Stamina directional parries, balancing Human Health against Vampire Blood Reserve, hunting Murohn across Vale Sangora, or installing Windows Steam mods safely.</p>
+    </header>
+
+    <section>
+      <h2>1. Directional Block PC Controls &amp; Stamina Economy</h2>
+      <p>On default PC controls, hold <strong>Block</strong> and press <strong>W, A, S, or D</strong> to match an enemy strike coming from above, left, below, or right. Matching the incoming arc negates the hit for <strong>zero Stamina cost</strong>, letting you counter immediately without exhausting Coen during extended night encounters.</p>
+      <p>For timing breakdowns, skill-tree interactions, and clip references, read the full <a href="https://dawnwalker.org/guides/directional-block">Directional Block guide</a>.</p>
+    </section>
+
+    <section>
+      <h2>2. Day Human Health vs. Night Blood Reserve</h2>
+      <table>
+        <thead>
+          <tr><th>Form &amp; Time Window</th><th>Active Pool</th><th>Verified Recovery Methods</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Daytime (Human)</strong> — 8 segments</td><td>Human Health</td><td>Mending Ointments, herbal salves, food consumables, and Witchcraft perks</td></tr>
+          <tr><td><strong>Nighttime (Vampire)</strong> — 8 segments</td><td>Segmented Blood Reserve</td><td>Combat feeding, Blood Phials, and high-yield nocturnal kills including Murohn</td></tr>
+        </tbody>
+      </table>
+      <p>Compare consumable ratios and emergency blood refills inside the <a href="https://dawnwalker.org/guides/vampire-healing">Dawnwalker healing guide</a>.</p>
+    </section>
+
+    <section>
+      <h2>3. Murohn Lairs &amp; Boss Blood Phials</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Murohn, Malformed Monstrosity</h3>
+          <p>Found across <strong>11 open-world Murohn Lair sites</strong> spanning 7 Vale Sangora regions plus <strong>3 quest encounters</strong> (including <em>Come Hither</em> and <em>Lost Blood</em>).</p>
+          <p>Locations &amp; drops: <a href="https://dawnwalker.org/guides/murohn">Murohn lair locations</a> · <a href="https://dawnwalker.org/maps/vale-sangora">Vale Sangora interactive map</a>.</p>
+        </div>
+        <div class="card">
+          <h3>5 Boss Blood Phials</h3>
+          <p>Ambrus, Bakir, Xanthe, Brencis, and Lacra unlock five distinct vampire powers. Saving phials for high-tier ranks avoids paying the manual 6 Skill Points + 4 time segments full baseline.</p>
+          <p>Rank-order savings: <a href="https://dawnwalker.org/guides/boss-blood-abilities">Blood Phial locations</a>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>4. Safe Windows Steam Modding Paths</h2>
+      <table>
+        <thead>
+          <tr><th>Mod Type</th><th>Target Windows Steam Directory</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Common Unreal asset overrides (<code>.pak</code>)</td><td><code>Dawnwalker\Content\Paks\~mods</code></td></tr>
+          <tr><td>UE4SS Lua gameplay scripts</td><td><code>Dawnwalker\Binaries\Win64\ue4ss\Mods</code></td></tr>
+        </tbody>
+      </table>
+      <p>Always check the package loader before copying files and keep a clean save backup. Full setup &amp; troubleshooting: <a href="https://dawnwalker.org/guides/mods">Dawnwalker mods guide</a>.</p>
+    </section>
+
+    <footer>
+      <p>Full walkthroughs, quest calculators, and interactive map: <a href="https://dawnwalker.org">https://dawnwalker.org</a> · MIT Licensed community reference sheet by Dawnwalker Wiki.</p>
+    </footer>
+  </main>
+</body>
+</html>
